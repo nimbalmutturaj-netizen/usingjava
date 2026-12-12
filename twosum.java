@@ -23,5 +23,8 @@ public class twosum {
         }
 
         System.out.println("No solution found");
+        System.out.println("no solution found:");
+
+
     }
 }
